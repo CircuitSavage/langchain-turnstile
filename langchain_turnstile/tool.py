@@ -43,7 +43,7 @@ class TurnstileInput(BaseModel):
         description=(
             "Proxy URL matching the browser's exit IP, as "
             "http://user:pass@host:port. Leave unset to solve through "
-            "Peak's own IP pool instead — fine for most sites, wrong for "
+            "Peak's own IP pool instead: fine for most sites, wrong for "
             "ones that bind the token to the requesting IP."
         ),
     )
@@ -99,6 +99,6 @@ class PeakTurnstileTool(BaseTool):
             # the whole chain crashing on a tool-level error.
             return f"ERROR: {exc}"
 
-    # No _arun override — BaseTool threads _run for async callers, and the
-    # Peak API's own latency (sub-second for Turnstile) makes a dedicated
+    # No _arun override: BaseTool threads _run for async callers, and one
+    # short HTTP call per solve makes a dedicated
     # async client not worth the extra dependency.

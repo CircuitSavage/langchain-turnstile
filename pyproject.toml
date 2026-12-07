@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-turnstile"
-version = "0.1.1"
+version = "0.1.2"
 description = "A LangChain Tool that solves Cloudflare Turnstile via the Peak API, for agents that drive a browser and hit a challenge."
 readme = "README.md"
 license = { text = "MIT" }
@@ -41,7 +41,7 @@ dev = ["pytest"]
 [project.urls]
 Homepage = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=langchain-turnstile"
 Documentation = "https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=langchain-turnstile"
-Pricing = "https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=langchain-turnstile"
+Pricing = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=langchain-turnstile#pricing"
 Source = "https://github.com/CircuitSavage/langchain-turnstile"
 
 [tool.hatch.build.targets.wheel]

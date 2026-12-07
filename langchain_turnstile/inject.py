@@ -1,6 +1,6 @@
 """The DOM-injection half of the loop: put a solved token back on the page.
 
-``PeakTurnstileTool`` only talks to the Peak API — it has no browser
+``PeakTurnstileTool`` only talks to the Peak API. It has no browser
 dependency, so it works the same way regardless of which browsing stack an
 agent has (Playwright, Selenium, a custom one). This module holds the JS
 that every one of Peak's other wrapper packages uses to place the token:

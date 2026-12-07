@@ -9,7 +9,7 @@ This pairs the solver tool with a plain "fetch a page" tool so the agent
 can read a sitekey off the HTML itself, call solve_cloudflare_turnstile,
 then use the returned token however the rest of its flow needs it (a real
 agent would likely pair this with a browser toolkit instead of fetch, so
-it can also inject the token back into a live page — see inject.py).
+it can also inject the token back into a live page; see inject.py).
 """
 
 import os
